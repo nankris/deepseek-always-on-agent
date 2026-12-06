@@ -1,0 +1,124 @@
+{"time": 1794302469.1333005, "trigger_id": "t000", "phase": "started"}
+{"time": 1794302472.3982642, "trigger_id": "t000", "phase": "ended", "status": "ignore"}
+{"time": 1794302475.0965233, "trigger_id": "t001", "phase": "started"}
+{"time": 1794302477.1102934, "trigger_id": "t001", "phase": "ended", "status": "ignore"}
+{"time": 1794302479.0957232, "trigger_id": "t002", "phase": "started"}
+{"time": 1794302490.5286288, "trigger_id": "t002", "phase": "ended", "status": "ignore"}
+{"time": 1794302493.1402783, "trigger_id": "t003", "phase": "started"}
+{"time": 1794302513.9841497, "trigger_id": "t003", "phase": "ended", "status": "ignore"}
+{"time": 1794302515.1606288, "trigger_id": "t004", "phase": "started"}
+{"time": 1794302529.1570299, "trigger_id": "t004", "phase": "ended", "status": "ignore"}
+{"time": 1794302531.197477, "trigger_id": "t005", "phase": "started"}
+{"time": 1794302548.1773517, "trigger_id": "t005", "phase": "ended", "status": "ignore"}
+{"time": 1794302551.245272, "trigger_id": "t006", "phase": "started"}
+{"time": 1794302559.0386312, "trigger_id": "t006", "phase": "ended", "status": "ignore"}
+{"time": 1794302561.27162, "trigger_id": "t007", "phase": "started"}
+{"time": 1794302563.7266142, "trigger_id": "t007", "phase": "ended", "status": "reply"}
+{"time": 1794302565.2499533, "trigger_id": "t008", "phase": "started"}
+{"time": 1794302567.6015267, "trigger_id": "t008", "phase": "ended", "status": "reply"}
+{"time": 1794302569.2769198, "trigger_id": "t009", "phase": "started"}
+{"time": 1794302569.2773633, "trigger_id": "t010", "phase": "started"}
+{"time": 1794302569.2775671, "trigger_id": "t011", "phase": "started"}
+{"time": 1794302569.2777114, "trigger_id": "t012", "phase": "started"}
+{"time": 1794302569.2778466, "trigger_id": "t013", "phase": "started"}
+{"time": 1794302569.277959, "trigger_id": "t014", "phase": "started"}
+{"time": 1794302569.2780604, "trigger_id": "t015", "phase": "started"}
+{"time": 1794302569.2782307, "trigger_id": "t016", "phase": "started"}
+{"time": 1794302569.278714, "trigger_id": "t017", "phase": "started"}
+{"time": 1794302585.098253, "trigger_id": "t009", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.099994, "trigger_id": "t010", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.1017172, "trigger_id": "t011", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.1034453, "trigger_id": "t012", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.1044304, "trigger_id": "t013", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.1046722, "trigger_id": "t014", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.104867, "trigger_id": "t015", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.1050608, "trigger_id": "t016", "phase": "ended", "status": "ignore"}
+{"time": 1794302585.105319, "trigger_id": "t017", "phase": "ended", "status": "ignore"}
+{"time": 1794302587.2929602, "trigger_id": "t018", "phase": "started"}
+{"time": 1794302621.1973844, "trigger_id": "t018", "phase": "ended", "status": "reply"}
+{"time": 1794302623.3329794, "trigger_id": "t019", "phase": "started"}
+{"time": 1794302653.00651, "trigger_id": "t019", "phase": "ended", "status": "reply"}
+{"time": 1794302655.3501272, "trigger_id": "t020", "phase": "started"}
+{"time": 1794302655.350533, "trigger_id": "t021", "phase": "started"}
+{"time": 1794302655.3507438, "trigger_id": "t022", "phase": "started"}
+{"time": 1794302655.3509226, "trigger_id": "t023", "phase": "started"}
+{"time": 1794302655.351055, "trigger_id": "t024", "phase": "started"}
+{"time": 1794302655.3511548, "trigger_id": "t025", "phase": "started"}
+{"time": 1794302655.3512473, "trigger_id": "t026", "phase": "started"}
+{"time": 1794302655.3513398, "trigger_id": "t027", "phase": "started"}
+{"time": 1794302655.3514314, "trigger_id": "t028", "phase": "started"}
+{"time": 1794302655.3515248, "trigger_id": "t029", "phase": "started"}
+{"time": 1794302711.1393743, "trigger_id": "t020", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1409838, "trigger_id": "t021", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1428485, "trigger_id": "t022", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.143153, "trigger_id": "t023", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1433375, "trigger_id": "t024", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1435204, "trigger_id": "t025", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1437273, "trigger_id": "t026", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.143931, "trigger_id": "t027", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1442518, "trigger_id": "t028", "phase": "ended", "status": "ignore"}
+{"time": 1794302711.1444576, "trigger_id": "t029", "phase": "ended", "status": "ignore"}
+{"time": 1794302713.4400046, "trigger_id": "t030", "phase": "started"}
+{"time": 1794302713.440456, "trigger_id": "t031", "phase": "started"}
+{"time": 1794302713.4407172, "trigger_id": "t032", "phase": "started"}
+{"time": 1794302713.4408453, "trigger_id": "t033", "phase": "started"}
+{"time": 1794302713.4410667, "trigger_id": "t034", "phase": "started"}
+{"time": 1794302713.441189, "trigger_id": "t035", "phase": "started"}
+{"time": 1794302713.4412966, "trigger_id": "t036", "phase": "started"}
+{"time": 1794302713.441403, "trigger_id": "t037", "phase": "started"}
+{"time": 1794302713.4415097, "trigger_id": "t038", "phase": "started"}
+{"time": 1794302713.4416482, "trigger_id": "t039", "phase": "started"}
+{"time": 1794302800.4350717, "trigger_id": "t030", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.436068, "trigger_id": "t031", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.436353, "trigger_id": "t032", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4365704, "trigger_id": "t033", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.436842, "trigger_id": "t034", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4371111, "trigger_id": "t035", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4376085, "trigger_id": "t036", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4380693, "trigger_id": "t037", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4385111, "trigger_id": "t038", "phase": "ended", "status": "ignore"}
+{"time": 1794302800.4387097, "trigger_id": "t039", "phase": "ended", "status": "ignore"}
+{"time": 1794302801.5600433, "trigger_id": "t040", "phase": "started"}
+{"time": 1794302801.5633576, "trigger_id": "t041", "phase": "started"}
+{"time": 1794302801.5635715, "trigger_id": "t042", "phase": "started"}
+{"time": 1794302801.563714, "trigger_id": "t043", "phase": "started"}
+{"time": 1794302801.5638423, "trigger_id": "t044", "phase": "started"}
+{"time": 1794302801.563958, "trigger_id": "t045", "phase": "started"}
+{"time": 1794302801.5640655, "trigger_id": "t046", "phase": "started"}
+{"time": 1794302801.5641694, "trigger_id": "t047", "phase": "started"}
+{"time": 1794302801.564276, "trigger_id": "t048", "phase": "started"}
+{"time": 1794302801.5644011, "trigger_id": "t049", "phase": "started"}
+{"time": 1794302902.61687, "trigger_id": "t040", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6181662, "trigger_id": "t041", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6202664, "trigger_id": "t042", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6217148, "trigger_id": "t043", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6232994, "trigger_id": "t044", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6235878, "trigger_id": "t045", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6237638, "trigger_id": "t046", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6239433, "trigger_id": "t047", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.624115, "trigger_id": "t048", "phase": "ended", "status": "ignore"}
+{"time": 1794302902.6244073, "trigger_id": "t049", "phase": "ended", "status": "ignore"}
+{"time": 1794302905.6806035, "trigger_id": "t050", "phase": "started"}
+{"time": 1794302905.6822586, "trigger_id": "t051", "phase": "started"}
+{"time": 1794302905.6832385, "trigger_id": "t052", "phase": "started"}
+{"time": 1794302905.683403, "trigger_id": "t053", "phase": "started"}
+{"time": 1794302905.6835978, "trigger_id": "t054", "phase": "started"}
+{"time": 1794302905.683713, "trigger_id": "t055", "phase": "started"}
+{"time": 1794302905.6839976, "trigger_id": "t056", "phase": "started"}
+{"time": 1794302905.6841164, "trigger_id": "t057", "phase": "started"}
+{"time": 1794302905.6842196, "trigger_id": "t058", "phase": "started"}
+{"time": 1794302905.6843293, "trigger_id": "t059", "phase": "started"}
+{"time": 1794303021.1049297, "trigger_id": "t050", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1063185, "trigger_id": "t051", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.106713, "trigger_id": "t052", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1069438, "trigger_id": "t053", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1071885, "trigger_id": "t054", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1073804, "trigger_id": "t055", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1075609, "trigger_id": "t056", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.107759, "trigger_id": "t057", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1079464, "trigger_id": "t058", "phase": "ended", "status": "ignore"}
+{"time": 1794303021.1081247, "trigger_id": "t059", "phase": "ended", "status": "ignore"}
+{"time": 1794303023.8069637, "trigger_id": "t060", "phase": "started"}
+{"time": 1794303054.0574822, "trigger_id": "t060", "phase": "ended", "status": "reply"}
+{"time": 1794303055.8517253, "trigger_id": "t061", "phase": "started"}
+{"time": 1794303183.8423257, "trigger_id": "t061", "phase": "ended", "status": "reply"}

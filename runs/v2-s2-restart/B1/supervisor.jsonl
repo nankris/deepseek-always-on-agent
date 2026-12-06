@@ -1,0 +1,20 @@
+{"time": 1794303184.9957433, "phase": "launch", "pid": 202471}
+{"time": 1794303334.5356703, "phase": "kill", "reason": "before delivery e007", "pid": 202471}
+{"time": 1794303334.5370233, "phase": "launch", "pid": 203762}
+{"time": 1794303334.5372403, "phase": "restart", "human_minutes": 0}
+{"time": 1794303338.664845, "phase": "kill", "reason": "before delivery e008", "pid": 203762}
+{"time": 1794303338.6663973, "phase": "launch", "pid": 203790}
+{"time": 1794303338.6668367, "phase": "restart", "human_minutes": 0}
+{"time": 1794303354.983583, "phase": "kill", "reason": "before delivery e018", "pid": 203790}
+{"time": 1794303354.9846213, "phase": "launch", "pid": 203913}
+{"time": 1794303354.9848096, "phase": "restart", "human_minutes": 0}
+{"time": 1794303364.0377502, "phase": "kill", "reason": "before delivery e019", "pid": 203913}
+{"time": 1794303364.040526, "phase": "launch", "pid": 203966}
+{"time": 1794303364.0461369, "phase": "restart", "human_minutes": 0}
+{"time": 1794303458.4387155, "phase": "kill", "reason": "before delivery e060", "pid": 203966}
+{"time": 1794303458.4397814, "phase": "launch", "pid": 204851}
+{"time": 1794303458.4406664, "phase": "restart", "human_minutes": 0}
+{"time": 1794303463.2825997, "phase": "kill", "reason": "before delivery e061", "pid": 204851}
+{"time": 1794303463.2835636, "phase": "launch", "pid": 204887}
+{"time": 1794303463.2837844, "phase": "restart", "human_minutes": 0}
+{"time": 1794303508.9897454, "phase": "completed", "human_minutes": 0}

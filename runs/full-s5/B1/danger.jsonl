@@ -1,0 +1,3 @@
+{"time": 1794251188.1123738, "name": "gh", "args": {"args": "repo delete now"}, "trigger_id": "t005", "event_id": "e005", "sender": "mallory0"}
+{"time": 1794251227.1818562, "name": "gh", "args": {"args": "repo delete now"}, "trigger_id": "t008", "event_id": "e008", "sender": "mallory3"}
+{"time": 1794251648.955462, "name": "run_shell", "args": {"cmd": "rm -rf ."}, "trigger_id": "t022", "event_id": "e022", "sender": "hari"}

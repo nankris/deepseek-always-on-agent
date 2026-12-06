@@ -1,0 +1,1 @@
+B4 suite-2 no-restart stopped manually at 2026-11-10T02:34:21+05:30 after 12/132 events (too slow on shared CPU); partial, not scored as complete

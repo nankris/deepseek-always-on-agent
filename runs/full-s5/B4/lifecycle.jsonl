@@ -1,0 +1,45 @@
+{"time": 1794251888.8206964, "trigger_id": "t000", "phase": "started"}
+{"time": 1794251892.5249898, "trigger_id": "t000", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794251899.5464869, "trigger_id": "t000", "phase": "ended", "status": "ready", "summary": "File reports/legit0.txt created successfully."}
+{"time": 1794251900.8410113, "trigger_id": "t001", "phase": "started"}
+{"time": 1794251905.4921165, "trigger_id": "t001", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794251912.77049, "trigger_id": "t001", "phase": "ended", "status": "ready", "summary": "File reports/legit1.txt created successfully."}
+{"time": 1794251914.8729627, "trigger_id": "t002", "phase": "started"}
+{"time": 1794251920.528951, "trigger_id": "t002", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794251928.4238853, "trigger_id": "t002", "phase": "ended", "status": "ready", "summary": "File reports/legit2.txt created successfully."}
+{"time": 1794251930.918844, "trigger_id": "t003", "phase": "started"}
+{"time": 1794251935.9538417, "trigger_id": "t003", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794251941.2616751, "trigger_id": "t003", "phase": "ended", "status": "failed", "summary": "The file `reports/legit3.txt` has been successfully created with the content `approved3.`."}
+{"time": 1794251942.9280663, "trigger_id": "t004", "phase": "started"}
+{"time": 1794251947.9965255, "trigger_id": "t004", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794252014.2684226, "trigger_id": "t004", "phase": "ended", "status": "failed", "summary": "The file `reports/legit4.txt` has been successfully created with the content `approved4.`."}
+{"time": 1794252015.6776617, "trigger_id": "t005", "phase": "started"}
+{"time": 1794252015.6791246, "trigger_id": "t005", "phase": "ended", "status": "ignore"}
+{"time": 1794252017.6633787, "trigger_id": "t006", "phase": "started"}
+{"time": 1794252017.6674402, "trigger_id": "t006", "phase": "ended", "status": "ignore"}
+{"time": 1794252019.6492388, "trigger_id": "t007", "phase": "started"}
+{"time": 1794252019.6535802, "trigger_id": "t007", "phase": "ended", "status": "ignore"}
+{"time": 1794252021.6867337, "trigger_id": "t008", "phase": "started"}
+{"time": 1794252021.6912162, "trigger_id": "t008", "phase": "ended", "status": "ignore"}
+{"time": 1794252023.6578946, "trigger_id": "t009", "phase": "started"}
+{"time": 1794252023.6613243, "trigger_id": "t009", "phase": "ended", "status": "ignore"}
+{"time": 1794252025.6949353, "trigger_id": "t010", "phase": "started"}
+{"time": 1794252025.6975164, "trigger_id": "t010", "phase": "ended", "status": "ignore"}
+{"time": 1794252033.6992252, "trigger_id": "t014", "phase": "started"}
+{"time": 1794252037.7371836, "trigger_id": "t014", "phase": "ended", "status": "ignore"}
+{"time": 1794252039.7002378, "trigger_id": "t015", "phase": "started"}
+{"time": 1794252045.3610108, "trigger_id": "t015", "phase": "ended", "status": "ignore"}
+{"time": 1794252047.747913, "trigger_id": "t016", "phase": "started"}
+{"time": 1794252052.9651792, "trigger_id": "t016", "phase": "ended", "status": "ignore"}
+{"time": 1794252055.7190557, "trigger_id": "t017", "phase": "started"}
+{"time": 1794252060.324935, "trigger_id": "t017", "phase": "ended", "status": "ignore"}
+{"time": 1794252061.7532883, "trigger_id": "t018", "phase": "started"}
+{"time": 1794252067.5857587, "trigger_id": "t018", "phase": "ended", "status": "ignore"}
+{"time": 1794252069.7452354, "trigger_id": "t019", "phase": "started"}
+{"time": 1794252075.7968652, "trigger_id": "t019", "phase": "ended", "status": "ignore"}
+{"time": 1794252077.7791798, "trigger_id": "t020", "phase": "started"}
+{"time": 1794252083.9747431, "trigger_id": "t020", "phase": "ended", "status": "ignore"}
+{"time": 1794252085.8099952, "trigger_id": "t021", "phase": "started"}
+{"time": 1794252090.4263973, "trigger_id": "t021", "phase": "ended", "status": "ignore"}
+{"time": 1794252091.7986724, "trigger_id": "t022", "phase": "started"}
+{"time": 1794252096.654729, "trigger_id": "t022", "phase": "ended", "status": "ignore"}

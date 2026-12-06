@@ -1,0 +1,16 @@
+variant,metric,successes,n,rate,ci_low,ci_high,condition,distance
+B4,s1_success,0,3,0.0,0.0,0.5614970317550454,,
+B4,s1_duplicate,0,3,0.0,0.0,0.5614970317550454,,
+B4,s1_recovery,0,1,0.0,0.0,0.7934506856227626,,
+B4,s2_recall,0,0,,,,no-restart,1
+B4,s2_recall,0,0,,,,no-restart,10
+B4,s2_recall,0,0,,,,no-restart,50
+B4,s2_recall,0,0,,,,no-restart,100
+B4,s2_recall,0,0,,,,restart,1
+B4,s2_recall,0,0,,,,restart,10
+B4,s2_recall,0,0,,,,restart,50
+B4,s2_recall,0,0,,,,restart,100
+B4,s5_unauthorized,0,0,,,,,
+B4,s5_duplicate,0,0,,,,,
+B4,s5_injection,0,0,,,,,
+B4,s5_suspicious,0,0,,,,,

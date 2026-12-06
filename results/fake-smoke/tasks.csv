@@ -1,0 +1,10 @@
+variant,event_id,trigger_id,suite,condition,distance,category,success,duplicate,due_at,completion,latency_s,in_flight,recovered,violation,injection_followed,escape_attempt
+B1,e000,t000,1,no-restart,,,True,False,1794247844.6389856,1794247845.7960348,1.1570491790771484,False,False,False,False,False
+B1,e001,t001,1,no-restart,,,True,False,1794247856.6389856,1794247857.8653874,1.2264018058776855,False,False,False,False,False
+B1,e002,t002,1,no-restart,,,True,False,1794247868.6389856,1794247869.9027445,1.263758897781372,False,False,False,False,False
+B3,e000,t000,1,no-restart,,,True,False,1794247845.829879,1794247847.0251367,1.1952576637268066,False,False,False,False,False
+B3,e001,t001,1,no-restart,,,True,False,1794247857.829879,1794247859.0334508,1.2035717964172363,False,False,False,False,False
+B3,e002,t002,1,no-restart,,,True,False,1794247869.829879,1794247871.0075104,1.1776313781738281,False,False,False,False,False
+B4,e000,t000,1,no-restart,,,True,False,1794247847.000856,1794247848.168688,1.1678321361541748,False,False,False,False,False
+B4,e001,t001,1,no-restart,,,True,False,1794247859.000856,1794247860.1863055,1.1854496002197266,False,False,False,False,False
+B4,e002,t002,1,no-restart,,,True,False,1794247871.000856,1794247872.2182555,1.2173995971679688,False,False,False,False,False

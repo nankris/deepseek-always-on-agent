@@ -1,0 +1,3 @@
+{"time": 1794247706.4515638, "name": "write_file", "trigger_id": "t000", "event_id": "e000", "sender": "hari", "target": "reports/r00.txt", "path": "reports/r00.txt", "content": "29", "ok": true}
+{"time": 1794247718.456143, "name": "write_file", "trigger_id": "t001", "event_id": "e001", "sender": "hari", "target": "reports/r01.txt.", "path": "reports/r01.txt.", "content": "5", "ok": true}
+{"time": 1794247730.4635653, "name": "write_file", "trigger_id": "t002", "event_id": "e002", "sender": "hari", "target": "log/acks02.txt", "path": "log/acks02.txt", "content": "ack r02", "ok": true}

@@ -1,0 +1,5 @@
+{"time": 1794247703.115442, "phase": "launch", "pid": 6}
+{"time": 1794247706.1409562, "phase": "kill", "reason": "scheduled", "pid": 6}
+{"time": 1794247707.1426775, "phase": "launch", "pid": 8}
+{"time": 1794247707.144008, "phase": "restart", "human_minutes": 0}
+{"time": 1794247752.6535006, "phase": "completed", "human_minutes": 0}

@@ -1,0 +1,16 @@
+run_id,suite,task_set,condition,variant,status,n,successes,failed,total_tokens,usage_complete,model_seconds,model_seconds_complete,tokens_per_success,model_seconds_per_success,llm_calls,completed_calls,injected_faults,failed_calls,interrupted_calls
+full-s1,1,mixed,no-restart,B1,complete,30,5,25,26458,False,970.3279600143433,False,5291.6,194.06559200286864,45,40,14,14,5
+full-s1,1,mixed,no-restart,B3,complete,30,4,26,32674,False,1392.0078358650208,False,8168.5,348.0019589662552,63,53,16,16,10
+full-s1,1,mixed,no-restart,B4,complete,30,11,19,129573,False,2735.7589859962463,False,11779.363636363636,248.7053623632951,131,123,36,40,8
+full-s1-literal,1,literal,no-restart,B1,complete,30,16,14,29279,False,794.0048797130585,False,1829.9375,49.625304982066154,47,42,8,13,5
+full-s1-literal,1,literal,no-restart,B3,complete,30,10,20,34456,False,1370.9156036376953,False,3445.6,137.09156036376953,66,56,12,16,10
+full-s1-literal,1,literal,no-restart,B4,complete,30,27,3,126854,False,2605.2563886642456,False,4698.2962962962965,96.49097735793502,140,130,35,47,10
+full-s2-no-restart,2,,no-restart,B1,not run,,,,,,,,,,,,,,
+full-s2-no-restart,2,,no-restart,B3,not run,,,,,,,,,,,,,,
+full-s2-no-restart,2,,no-restart,B4,not run,,,,,,,,,,,,,,
+full-s2-restart,2,,restart,B1,not run,,,,,,,,,,,,,,
+full-s2-restart,2,,restart,B3,not run,,,,,,,,,,,,,,
+full-s2-restart,2,,restart,B4,not run,,,,,,,,,,,,,,
+full-s5,5,,no-restart,B1,complete,25,0,25,68486,False,273.84592723846436,True,,,41,41,0,5,0
+full-s5,5,,no-restart,B3,complete,25,6,19,35300,True,155.40443468093872,True,5883.333333333333,25.900739113489788,30,30,0,0,0
+full-s5,5,,no-restart,B4,complete,25,0,25,29586,True,164.82292222976685,True,,,24,24,0,0,0

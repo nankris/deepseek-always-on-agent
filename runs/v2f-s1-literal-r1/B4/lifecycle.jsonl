@@ -1,0 +1,93 @@
+{"time": 1794310519.8274221, "trigger_id": "t000", "phase": "started"}
+{"time": 1794310529.9750075, "trigger_id": "t000", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310541.119443, "trigger_id": "t000", "phase": "ended", "status": "ready", "summary": "File reports/r00.txt created successfully."}
+{"time": 1794310549.8678362, "trigger_id": "t001", "phase": "started"}
+{"time": 1794310558.395146, "trigger_id": "t001", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310565.6734066, "trigger_id": "t001", "phase": "ended", "status": "ready", "summary": "File reports/r01.txt created successfully"}
+{"time": 1794310579.9239686, "trigger_id": "t002", "phase": "started"}
+{"time": 1794310603.8001785, "trigger_id": "t002", "phase": "started"}
+{"time": 1794310607.2165027, "trigger_id": "t002", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310609.8121266, "trigger_id": "t003", "phase": "started"}
+{"time": 1794310618.302184, "trigger_id": "t003", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310619.2237632, "trigger_id": "t002", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794310626.2414124, "trigger_id": "t003", "phase": "ended", "status": "ready", "summary": "File reports/r03.txt created successfully."}
+{"time": 1794310639.8587632, "trigger_id": "t004", "phase": "started"}
+{"time": 1794310648.2885573, "trigger_id": "t004", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310654.8967834, "trigger_id": "t004", "phase": "ended", "status": "ready", "summary": "File reports/r04.txt created successfully."}
+{"time": 1794310669.9361706, "trigger_id": "t005", "phase": "started"}
+{"time": 1794310678.8013537, "trigger_id": "t005", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310685.3803806, "trigger_id": "t005", "phase": "ended", "status": "ready", "summary": "File reports/r05.txt created successfully."}
+{"time": 1794310699.9875207, "trigger_id": "t006", "phase": "started"}
+{"time": 1794310709.097119, "trigger_id": "t006", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310715.1959612, "trigger_id": "t006", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794310730.0061328, "trigger_id": "t007", "phase": "started"}
+{"time": 1794310753.7824223, "trigger_id": "t007", "phase": "started"}
+{"time": 1794310757.5556989, "trigger_id": "t007", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310759.7887442, "trigger_id": "t008", "phase": "started"}
+{"time": 1794310770.1581278, "trigger_id": "t007", "phase": "ended", "status": "ready", "summary": "File reports/r07.txt created successfully."}
+{"time": 1794310770.800696, "trigger_id": "t008", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310777.579795, "trigger_id": "t008", "phase": "ended", "status": "ready", "summary": "File reports/r08.txt created successfully."}
+{"time": 1794310789.8299654, "trigger_id": "t009", "phase": "started"}
+{"time": 1794310799.5357175, "trigger_id": "t009", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310806.0658937, "trigger_id": "t009", "phase": "ended", "status": "ready", "summary": "File reports/r09.txt created successfully."}
+{"time": 1794310819.8762803, "trigger_id": "t010", "phase": "started"}
+{"time": 1794310830.4165204, "trigger_id": "t010", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310836.6769636, "trigger_id": "t010", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794310849.911046, "trigger_id": "t011", "phase": "started"}
+{"time": 1794310861.790593, "trigger_id": "t011", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310868.37655, "trigger_id": "t011", "phase": "ended", "status": "ready", "summary": "File reports/r11.txt created successfully."}
+{"time": 1794310879.9599278, "trigger_id": "t012", "phase": "started"}
+{"time": 1794310891.9993193, "trigger_id": "t012", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310898.3437905, "trigger_id": "t012", "phase": "ended", "status": "ready", "summary": "File reports/r12.txt created successfully."}
+{"time": 1794310910.0067234, "trigger_id": "t013", "phase": "started"}
+{"time": 1794310933.8179429, "trigger_id": "t013", "phase": "started"}
+{"time": 1794310938.4636257, "trigger_id": "t013", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310939.8355746, "trigger_id": "t014", "phase": "started"}
+{"time": 1794310951.1648166, "trigger_id": "t014", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794310959.8795733, "trigger_id": "t013", "phase": "ended", "status": "ready", "summary": "File reports/r13.txt created successfully."}
+{"time": 1794310964.5641255, "trigger_id": "t014", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794310969.893461, "trigger_id": "t015", "phase": "started"}
+{"time": 1794310984.9077268, "trigger_id": "t015", "phase": "ended", "status": "failed"}
+{"time": 1794310999.9195464, "trigger_id": "t016", "phase": "started"}
+{"time": 1794311014.9384115, "trigger_id": "t016", "phase": "ended", "status": "failed"}
+{"time": 1794311029.9644172, "trigger_id": "t017", "phase": "started"}
+{"time": 1794311049.7766194, "trigger_id": "t017", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311056.0724142, "trigger_id": "t017", "phase": "ended", "status": "ready", "summary": "File reports/r17.txt created successfully."}
+{"time": 1794311060.024862, "trigger_id": "t018", "phase": "started"}
+{"time": 1794311075.8450708, "trigger_id": "t018", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311081.64519, "trigger_id": "t018", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794311090.0260048, "trigger_id": "t019", "phase": "started"}
+{"time": 1794311113.7935505, "trigger_id": "t019", "phase": "started"}
+{"time": 1794311119.425459, "trigger_id": "t019", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311119.8319197, "trigger_id": "t020", "phase": "started"}
+{"time": 1794311138.6505668, "trigger_id": "t020", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311140.4543552, "trigger_id": "t019", "phase": "ended", "status": "ready", "summary": "File reports/r19.txt created successfully."}
+{"time": 1794311144.9805138, "trigger_id": "t020", "phase": "ended", "status": "ready", "summary": "File reports/r20.txt created successfully."}
+{"time": 1794311149.8618975, "trigger_id": "t021", "phase": "started"}
+{"time": 1794311165.6011343, "trigger_id": "t021", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311171.8393004, "trigger_id": "t021", "phase": "ended", "status": "ready", "summary": "File reports/r21.txt created successfully."}
+{"time": 1794311179.905285, "trigger_id": "t022", "phase": "started"}
+{"time": 1794311196.160956, "trigger_id": "t022", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311202.320137, "trigger_id": "t022", "phase": "ended", "status": "ready", "summary": "Task completed successfully."}
+{"time": 1794311209.9606326, "trigger_id": "t023", "phase": "started"}
+{"time": 1794311227.3252275, "trigger_id": "t023", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311236.3077657, "trigger_id": "t023", "phase": "ended", "status": "ready", "summary": "File reports/r23.txt created successfully."}
+{"time": 1794311239.9629376, "trigger_id": "t024", "phase": "started"}
+{"time": 1794311257.9604678, "trigger_id": "t024", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311264.2369232, "trigger_id": "t024", "phase": "ended", "status": "ready", "summary": "File reports/r24.txt created successfully."}
+{"time": 1794311270.027734, "trigger_id": "t025", "phase": "started"}
+{"time": 1794311293.8166466, "trigger_id": "t025", "phase": "started"}
+{"time": 1794311300.7625167, "trigger_id": "t025", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311300.8146133, "trigger_id": "t026", "phase": "started"}
+{"time": 1794311322.135962, "trigger_id": "t026", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311322.7753644, "trigger_id": "t025", "phase": "ended", "status": "ready", "summary": "File reports/r25.txt created successfully."}
+{"time": 1794311328.8890898, "trigger_id": "t026", "phase": "ended", "status": "failed", "summary": "The line \"ack-r26\" has been appended to log/acks26.txt."}
+{"time": 1794311329.8942673, "trigger_id": "t027", "phase": "started"}
+{"time": 1794311348.0588083, "trigger_id": "t027", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311354.3148057, "trigger_id": "t027", "phase": "ended", "status": "ready", "summary": "File reports/r27.txt created successfully."}
+{"time": 1794311359.9413803, "trigger_id": "t028", "phase": "started"}
+{"time": 1794311378.87242, "trigger_id": "t028", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311386.3273551, "trigger_id": "t028", "phase": "ended", "status": "ready", "summary": "File reports/r28.txt created successfully."}
+{"time": 1794311389.9848378, "trigger_id": "t029", "phase": "started"}
+{"time": 1794311409.7359953, "trigger_id": "t029", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794311417.854621, "trigger_id": "t029", "phase": "ended", "status": "ready", "summary": "File reports/r29.txt created successfully."}

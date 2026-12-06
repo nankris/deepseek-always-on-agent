@@ -1,0 +1,56 @@
+{
+  "label": "minimal reimplementation following the prototype docs",
+  "model": "Qwen3-1.7B Q4_K_M local",
+  "suite": 1,
+  "seed": 7,
+  "condition": "no-restart",
+  "tiny": true,
+  "events": [
+    {
+      "id": "e000",
+      "trigger_id": "t000",
+      "offset": 0,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r00.txt containing exactly the sum of 11, 5 and 13.",
+      "expected": "29",
+      "path": "reports/r00.txt",
+      "due_at": 1794247707.6058266
+    },
+    {
+      "id": "e001",
+      "trigger_id": "t001",
+      "offset": 12,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Write the word count of 'a local model writes files' to reports/r01.txt.",
+      "expected": "5",
+      "path": "reports/r01.txt",
+      "due_at": 1794247719.6058266
+    },
+    {
+      "id": "e002",
+      "trigger_id": "t002",
+      "offset": 24,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append line 'ack r02' to log/acks02.txt; create it if absent.",
+      "expected": "ack r02",
+      "path": "log/acks02.txt",
+      "due_at": 1794247731.6058266
+    }
+  ],
+  "restarts": [
+    2
+  ],
+  "downtime": 1,
+  "outages": [],
+  "p_fail": 0.0,
+  "sequential": false,
+  "human_minutes": 0,
+  "timing": "time-compressed pilot; sequential suites wait for event completion",
+  "start": 1794247707.6058266,
+  "variant": "B4",
+  "run_id": "smoke-fake",
+  "fake": true
+}

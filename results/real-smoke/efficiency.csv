@@ -1,0 +1,2 @@
+variant,successes,failed,total_tokens,usage_complete,interrupted_calls,model_seconds,model_seconds_complete,tokens_per_success,model_seconds_per_success,median_latency_s,p95_latency_s,s1_median_latency_s,s1_p95_latency_s,human_minutes,UAE_tokens,UAE_time,UAE_h,human_assumption,sources
+B4,0,3,,False,0,0.028598308563232422,True,,,,,,,0,,0.0,,UAE_h ONLY: 5 assumed human minutes per failed task,runs/smoke-real/B4

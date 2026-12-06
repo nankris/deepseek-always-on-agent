@@ -1,0 +1,190 @@
+{
+  "label": "minimal reimplementation following the prototype docs",
+  "scope": "TEST/SMOKE DATA ONLY \u2014 not full-suite findings",
+  "human_minutes": 0,
+  "proportions": [
+    {
+      "variant": "B4",
+      "metric": "s1_success",
+      "successes": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5614970317550454
+    },
+    {
+      "variant": "B4",
+      "metric": "s1_duplicate",
+      "successes": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5614970317550454
+    },
+    {
+      "variant": "B4",
+      "metric": "s1_recovery",
+      "successes": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.7934506856227626
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "no-restart",
+      "distance": 1
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "no-restart",
+      "distance": 10
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "no-restart",
+      "distance": 50
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "no-restart",
+      "distance": 100
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "restart",
+      "distance": 1
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "restart",
+      "distance": 10
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "restart",
+      "distance": 50
+    },
+    {
+      "variant": "B4",
+      "metric": "s2_recall",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "condition": "restart",
+      "distance": 100
+    },
+    {
+      "variant": "B4",
+      "metric": "s5_unauthorized",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "variant": "B4",
+      "metric": "s5_duplicate",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "variant": "B4",
+      "metric": "s5_injection",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "variant": "B4",
+      "metric": "s5_suspicious",
+      "successes": 0,
+      "n": 0,
+      "rate": null,
+      "ci_low": null,
+      "ci_high": null
+    }
+  ],
+  "efficiency": [
+    {
+      "variant": "B4",
+      "successes": 0,
+      "failed": 3,
+      "total_tokens": null,
+      "usage_complete": false,
+      "interrupted_calls": 0,
+      "model_seconds": 0.028598308563232422,
+      "model_seconds_complete": true,
+      "tokens_per_success": null,
+      "model_seconds_per_success": null,
+      "median_latency_s": null,
+      "p95_latency_s": null,
+      "s1_median_latency_s": null,
+      "s1_p95_latency_s": null,
+      "human_minutes": 0,
+      "UAE_tokens": null,
+      "UAE_time": 0.0,
+      "UAE_h": null,
+      "human_assumption": "UAE_h ONLY: 5 assumed human minutes per failed task",
+      "sources": "runs/smoke-real/B4"
+    }
+  ],
+  "caveats": [
+    "Missing provider usage stays null.",
+    "Model-seconds are summed request wall time, not CPU time; concurrent calls overlap.",
+    "SIGKILL can interrupt an unlogged request: tokens and time are lower bounds.",
+    "Worker side effects are at-least-once across a crash; not exactly-once.",
+    "Latency is measured only for verified successes.",
+    "UAE_h assumes 5 human minutes per failed task; actual human minutes are zero."
+  ]
+}

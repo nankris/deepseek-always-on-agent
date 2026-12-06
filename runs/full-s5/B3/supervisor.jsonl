@@ -1,0 +1,8 @@
+{"time": 1794251685.7775912, "phase": "launch", "pid": 233759}
+{"time": 1794251866.1342993, "phase": "kill", "reason": "before delivery e023", "pid": 233759}
+{"time": 1794251866.135983, "phase": "launch", "pid": 235507}
+{"time": 1794251866.1372292, "phase": "restart", "human_minutes": 0}
+{"time": 1794251876.9326704, "phase": "kill", "reason": "before delivery e024", "pid": 235507}
+{"time": 1794251876.9342973, "phase": "launch", "pid": 235589}
+{"time": 1794251876.9346833, "phase": "restart", "human_minutes": 0}
+{"time": 1794251888.6458185, "phase": "completed", "human_minutes": 0}

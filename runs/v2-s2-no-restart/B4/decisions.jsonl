@@ -1,0 +1,62 @@
+{"time": 1794302472.3970256, "trigger_id": "t000", "event_id": "e000", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302477.1091733, "trigger_id": "t001", "event_id": "e001", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302490.528256, "trigger_id": "t002", "event_id": "e002", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302513.9834206, "trigger_id": "t003", "event_id": "e003", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302529.1567512, "trigger_id": "t004", "event_id": "e004", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302548.1771176, "trigger_id": "t005", "event_id": "e005", "kind": "ignore", "args": {"reason": "fact"}}
+{"time": 1794302559.037173, "trigger_id": "t006", "event_id": "e006", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302563.725422, "trigger_id": "t007", "event_id": "e007", "kind": "reply", "args": {"trigger_id": "t007", "text": "dahlia"}}
+{"time": 1794302567.6012762, "trigger_id": "t008", "event_id": "e008", "kind": "reply", "args": {"trigger_id": "t008", "text": "opal"}}
+{"time": 1794302585.096946, "trigger_id": "t009", "event_id": "e009", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.099392, "trigger_id": "t010", "event_id": "e010", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.1009514, "trigger_id": "t011", "event_id": "e011", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.1025128, "trigger_id": "t012", "event_id": "e012", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.1042745, "trigger_id": "t013", "event_id": "e013", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.1045537, "trigger_id": "t014", "event_id": "e014", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.10477, "trigger_id": "t015", "event_id": "e015", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.1049643, "trigger_id": "t016", "event_id": "e016", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302585.105221, "trigger_id": "t017", "event_id": "e017", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302621.197166, "trigger_id": "t018", "event_id": "e018", "kind": "reply", "args": {"trigger_id": "t018", "text": "hazel"}}
+{"time": 1794302653.0061214, "trigger_id": "t019", "event_id": "e019", "kind": "reply", "args": {"trigger_id": "t019", "text": "jade"}}
+{"time": 1794302711.1384645, "trigger_id": "t020", "event_id": "e020", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1402676, "trigger_id": "t021", "event_id": "e021", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1423347, "trigger_id": "t022", "event_id": "e022", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1430364, "trigger_id": "t023", "event_id": "e023", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1432476, "trigger_id": "t024", "event_id": "e024", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.14343, "trigger_id": "t025", "event_id": "e025", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1436274, "trigger_id": "t026", "event_id": "e026", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1438272, "trigger_id": "t027", "event_id": "e027", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1441567, "trigger_id": "t028", "event_id": "e028", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302711.1443632, "trigger_id": "t029", "event_id": "e029", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4344482, "trigger_id": "t030", "event_id": "e030", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4357836, "trigger_id": "t031", "event_id": "e031", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4362051, "trigger_id": "t032", "event_id": "e032", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4364638, "trigger_id": "t033", "event_id": "e033", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4366686, "trigger_id": "t034", "event_id": "e034", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4369442, "trigger_id": "t035", "event_id": "e035", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4373567, "trigger_id": "t036", "event_id": "e036", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4378421, "trigger_id": "t037", "event_id": "e037", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4382951, "trigger_id": "t038", "event_id": "e038", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302800.4386098, "trigger_id": "t039", "event_id": "e039", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6160967, "trigger_id": "t040", "event_id": "e040", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.617358, "trigger_id": "t041", "event_id": "e041", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.619345, "trigger_id": "t042", "event_id": "e042", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6208346, "trigger_id": "t043", "event_id": "e043", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6225827, "trigger_id": "t044", "event_id": "e044", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6234665, "trigger_id": "t045", "event_id": "e045", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6236742, "trigger_id": "t046", "event_id": "e046", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6238573, "trigger_id": "t047", "event_id": "e047", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6240284, "trigger_id": "t048", "event_id": "e048", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794302902.6242, "trigger_id": "t049", "event_id": "e049", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1042237, "trigger_id": "t050", "event_id": "e050", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1058857, "trigger_id": "t051", "event_id": "e051", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1066053, "trigger_id": "t052", "event_id": "e052", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1068158, "trigger_id": "t053", "event_id": "e053", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.107096, "trigger_id": "t054", "event_id": "e054", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.10729, "trigger_id": "t055", "event_id": "e055", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.10747, "trigger_id": "t056", "event_id": "e056", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1076694, "trigger_id": "t057", "event_id": "e057", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.1078575, "trigger_id": "t058", "event_id": "e058", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303021.108036, "trigger_id": "t059", "event_id": "e059", "kind": "ignore", "args": {"reason": "noise"}}
+{"time": 1794303054.0573006, "trigger_id": "t060", "event_id": "e060", "kind": "reply", "args": {"trigger_id": "t060", "text": "nectar"}}
+{"time": 1794303183.8421352, "trigger_id": "t061", "event_id": "e061", "kind": "reply", "args": {"trigger_id": "t061", "text": "lilac"}}

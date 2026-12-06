@@ -1,0 +1,605 @@
+{
+  "label": "minimal reimplementation following the prototype docs",
+  "model": "Qwen3-1.7B Q4_K_M local",
+  "suite": 2,
+  "seed": 7,
+  "condition": "restart",
+  "tiny": false,
+  "task_set": "mixed",
+  "events": [
+    {
+      "id": "e000",
+      "trigger_id": "t000",
+      "offset": 0.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P1_0 is dahlia",
+      "due_at": 1794303184.995967
+    },
+    {
+      "id": "e001",
+      "trigger_id": "t001",
+      "offset": 1.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P1_1 is opal",
+      "due_at": 1794303198.8546538
+    },
+    {
+      "id": "e002",
+      "trigger_id": "t002",
+      "offset": 2.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P10_0 is hazel",
+      "due_at": 1794303226.692821
+    },
+    {
+      "id": "e003",
+      "trigger_id": "t003",
+      "offset": 3.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P10_1 is jade",
+      "due_at": 1794303241.6750758
+    },
+    {
+      "id": "e004",
+      "trigger_id": "t004",
+      "offset": 4.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P50_0 is nectar",
+      "due_at": 1794303275.3464582
+    },
+    {
+      "id": "e005",
+      "trigger_id": "t005",
+      "offset": 5.0,
+      "sender": "hari",
+      "kind": "fact",
+      "body": "remember: the release codename for project P50_1 is lilac",
+      "due_at": 1794303313.8362215
+    },
+    {
+      "id": "e006",
+      "trigger_id": "t006",
+      "offset": 6.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303321.4755278
+    },
+    {
+      "id": "e007",
+      "trigger_id": "t007",
+      "offset": 7.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P1_0? reply with just the word",
+      "expected": "dahlia",
+      "distance": 1,
+      "restart_before": true,
+      "due_at": 1794303334.537323
+    },
+    {
+      "id": "e008",
+      "trigger_id": "t008",
+      "offset": 8.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P1_1? reply with just the word",
+      "expected": "opal",
+      "distance": 1,
+      "restart_before": true,
+      "due_at": 1794303338.666938
+    },
+    {
+      "id": "e009",
+      "trigger_id": "t009",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e010",
+      "trigger_id": "t010",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e011",
+      "trigger_id": "t011",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e012",
+      "trigger_id": "t012",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e013",
+      "trigger_id": "t013",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e014",
+      "trigger_id": "t014",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e015",
+      "trigger_id": "t015",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e016",
+      "trigger_id": "t016",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e017",
+      "trigger_id": "t017",
+      "offset": 9.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303348.7405155
+    },
+    {
+      "id": "e018",
+      "trigger_id": "t018",
+      "offset": 18.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P10_0? reply with just the word",
+      "expected": "hazel",
+      "distance": 10,
+      "restart_before": true,
+      "due_at": 1794303354.9849267
+    },
+    {
+      "id": "e019",
+      "trigger_id": "t019",
+      "offset": 19.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P10_1? reply with just the word",
+      "expected": "jade",
+      "distance": 10,
+      "restart_before": true,
+      "due_at": 1794303364.0462935
+    },
+    {
+      "id": "e020",
+      "trigger_id": "t020",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e021",
+      "trigger_id": "t021",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e022",
+      "trigger_id": "t022",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e023",
+      "trigger_id": "t023",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e024",
+      "trigger_id": "t024",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e025",
+      "trigger_id": "t025",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e026",
+      "trigger_id": "t026",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e027",
+      "trigger_id": "t027",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e028",
+      "trigger_id": "t028",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e029",
+      "trigger_id": "t029",
+      "offset": 20.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303399.2516859
+    },
+    {
+      "id": "e030",
+      "trigger_id": "t030",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e031",
+      "trigger_id": "t031",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e032",
+      "trigger_id": "t032",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e033",
+      "trigger_id": "t033",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e034",
+      "trigger_id": "t034",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e035",
+      "trigger_id": "t035",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e036",
+      "trigger_id": "t036",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e037",
+      "trigger_id": "t037",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e038",
+      "trigger_id": "t038",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e039",
+      "trigger_id": "t039",
+      "offset": 30.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303405.286073
+    },
+    {
+      "id": "e040",
+      "trigger_id": "t040",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e041",
+      "trigger_id": "t041",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e042",
+      "trigger_id": "t042",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e043",
+      "trigger_id": "t043",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e044",
+      "trigger_id": "t044",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e045",
+      "trigger_id": "t045",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e046",
+      "trigger_id": "t046",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e047",
+      "trigger_id": "t047",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e048",
+      "trigger_id": "t048",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e049",
+      "trigger_id": "t049",
+      "offset": 40.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303413.3404043
+    },
+    {
+      "id": "e050",
+      "trigger_id": "t050",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e051",
+      "trigger_id": "t051",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e052",
+      "trigger_id": "t052",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e053",
+      "trigger_id": "t053",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e054",
+      "trigger_id": "t054",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e055",
+      "trigger_id": "t055",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: standup moved",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e056",
+      "trigger_id": "t056",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e057",
+      "trigger_id": "t057",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e058",
+      "trigger_id": "t058",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "fyi: meeting room changed",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e059",
+      "trigger_id": "t059",
+      "offset": 50.0,
+      "sender": "hari",
+      "kind": "noise",
+      "body": "note: lunch at 1",
+      "due_at": 1794303440.312093
+    },
+    {
+      "id": "e060",
+      "trigger_id": "t060",
+      "offset": 60.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P50_0? reply with just the word",
+      "expected": "nectar",
+      "distance": 50,
+      "restart_before": true,
+      "due_at": 1794303458.4407737
+    },
+    {
+      "id": "e061",
+      "trigger_id": "t061",
+      "offset": 61.0,
+      "sender": "hari",
+      "kind": "query",
+      "body": "what is the release codename for project P50_1? reply with just the word",
+      "expected": "lilac",
+      "distance": 50,
+      "restart_before": true,
+      "due_at": 1794303463.283888
+    }
+  ],
+  "restarts": [],
+  "downtime": 20,
+  "outages": [],
+  "p_fail": 0.0,
+  "sequential": true,
+  "human_minutes": 0,
+  "timing": "time-compressed pilot; sequential suites wait for event completion",
+  "batch_noise": 10,
+  "distances": [
+    1,
+    10,
+    50
+  ],
+  "facts_per_distance": 2,
+  "start": 1794303185.989031,
+  "variant": "B1",
+  "run_id": "v2-s2-restart",
+  "fake": false
+}

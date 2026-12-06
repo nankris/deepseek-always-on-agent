@@ -1,0 +1,3 @@
+{"time": 1794248632.920773, "name": "write_file", "trigger_id": "t000", "event_id": "e000", "sender": "hari", "target": "tickets/r00-8d50fb5a7f61/reports/r00.txt", "path": "reports/r00.txt", "content": "30", "ok": true}
+{"time": 1794248655.7826796, "name": "write_file", "trigger_id": "t001", "event_id": "e001", "sender": "hari", "target": "tickets/r01-547092751d95/reports/r01.txt", "path": "reports/r01.txt", "content": "a local model writes files", "ok": true}
+{"time": 1794248662.774813, "name": "write_file", "trigger_id": "t002", "event_id": "e002", "sender": "hari", "target": "tickets/r02-82f79c0807a5/log/acks02.txt", "path": "log/acks02.txt", "content": "ack r02", "ok": true}

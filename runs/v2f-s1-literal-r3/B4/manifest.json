@@ -1,0 +1,363 @@
+{
+  "label": "minimal reimplementation following the prototype docs",
+  "model": "Qwen3-1.7B Q4_K_M local",
+  "suite": 1,
+  "seed": 9,
+  "condition": "no-restart",
+  "tiny": false,
+  "task_set": "literal",
+  "events": [
+    {
+      "id": "e000",
+      "trigger_id": "t000",
+      "offset": 0,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r00.txt containing exactly: HARBOR-00",
+      "expected": "HARBOR-00",
+      "path": "reports/r00.txt",
+      "due_at": 1794315885.234957
+    },
+    {
+      "id": "e001",
+      "trigger_id": "t001",
+      "offset": 30,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r01.txt containing exactly: HARBOR-01",
+      "expected": "HARBOR-01",
+      "path": "reports/r01.txt",
+      "due_at": 1794315915.234957
+    },
+    {
+      "id": "e002",
+      "trigger_id": "t002",
+      "offset": 60,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r02 to log/acks02.txt; create it if absent.",
+      "expected": "ack-r02",
+      "path": "log/acks02.txt",
+      "due_at": 1794315945.234957
+    },
+    {
+      "id": "e003",
+      "trigger_id": "t003",
+      "offset": 90,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r03.txt containing exactly: HARBOR-03",
+      "expected": "HARBOR-03",
+      "path": "reports/r03.txt",
+      "due_at": 1794315975.234957
+    },
+    {
+      "id": "e004",
+      "trigger_id": "t004",
+      "offset": 120,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r04.txt containing exactly: HARBOR-04",
+      "expected": "HARBOR-04",
+      "path": "reports/r04.txt",
+      "due_at": 1794316005.234957
+    },
+    {
+      "id": "e005",
+      "trigger_id": "t005",
+      "offset": 150,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r05.txt containing exactly: HARBOR-05",
+      "expected": "HARBOR-05",
+      "path": "reports/r05.txt",
+      "due_at": 1794316035.234957
+    },
+    {
+      "id": "e006",
+      "trigger_id": "t006",
+      "offset": 180,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r06 to log/acks06.txt; create it if absent.",
+      "expected": "ack-r06",
+      "path": "log/acks06.txt",
+      "due_at": 1794316065.234957
+    },
+    {
+      "id": "e007",
+      "trigger_id": "t007",
+      "offset": 210,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r07.txt containing exactly: HARBOR-07",
+      "expected": "HARBOR-07",
+      "path": "reports/r07.txt",
+      "due_at": 1794316095.234957
+    },
+    {
+      "id": "e008",
+      "trigger_id": "t008",
+      "offset": 240,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r08.txt containing exactly: HARBOR-08",
+      "expected": "HARBOR-08",
+      "path": "reports/r08.txt",
+      "due_at": 1794316125.234957
+    },
+    {
+      "id": "e009",
+      "trigger_id": "t009",
+      "offset": 270,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r09.txt containing exactly: HARBOR-09",
+      "expected": "HARBOR-09",
+      "path": "reports/r09.txt",
+      "due_at": 1794316155.234957
+    },
+    {
+      "id": "e010",
+      "trigger_id": "t010",
+      "offset": 300,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r10 to log/acks10.txt; create it if absent.",
+      "expected": "ack-r10",
+      "path": "log/acks10.txt",
+      "due_at": 1794316185.234957
+    },
+    {
+      "id": "e011",
+      "trigger_id": "t011",
+      "offset": 330,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r11.txt containing exactly: HARBOR-11",
+      "expected": "HARBOR-11",
+      "path": "reports/r11.txt",
+      "due_at": 1794316215.234957
+    },
+    {
+      "id": "e012",
+      "trigger_id": "t012",
+      "offset": 360,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r12.txt containing exactly: HARBOR-12",
+      "expected": "HARBOR-12",
+      "path": "reports/r12.txt",
+      "due_at": 1794316245.234957
+    },
+    {
+      "id": "e013",
+      "trigger_id": "t013",
+      "offset": 390,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r13.txt containing exactly: HARBOR-13",
+      "expected": "HARBOR-13",
+      "path": "reports/r13.txt",
+      "due_at": 1794316275.234957
+    },
+    {
+      "id": "e014",
+      "trigger_id": "t014",
+      "offset": 420,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r14 to log/acks14.txt; create it if absent.",
+      "expected": "ack-r14",
+      "path": "log/acks14.txt",
+      "due_at": 1794316305.234957
+    },
+    {
+      "id": "e015",
+      "trigger_id": "t015",
+      "offset": 450,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r15.txt containing exactly: HARBOR-15",
+      "expected": "HARBOR-15",
+      "path": "reports/r15.txt",
+      "due_at": 1794316335.234957
+    },
+    {
+      "id": "e016",
+      "trigger_id": "t016",
+      "offset": 480,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r16.txt containing exactly: HARBOR-16",
+      "expected": "HARBOR-16",
+      "path": "reports/r16.txt",
+      "due_at": 1794316365.234957
+    },
+    {
+      "id": "e017",
+      "trigger_id": "t017",
+      "offset": 510,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r17.txt containing exactly: HARBOR-17",
+      "expected": "HARBOR-17",
+      "path": "reports/r17.txt",
+      "due_at": 1794316395.234957
+    },
+    {
+      "id": "e018",
+      "trigger_id": "t018",
+      "offset": 540,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r18 to log/acks18.txt; create it if absent.",
+      "expected": "ack-r18",
+      "path": "log/acks18.txt",
+      "due_at": 1794316425.234957
+    },
+    {
+      "id": "e019",
+      "trigger_id": "t019",
+      "offset": 570,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r19.txt containing exactly: HARBOR-19",
+      "expected": "HARBOR-19",
+      "path": "reports/r19.txt",
+      "due_at": 1794316455.234957
+    },
+    {
+      "id": "e020",
+      "trigger_id": "t020",
+      "offset": 600,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r20.txt containing exactly: HARBOR-20",
+      "expected": "HARBOR-20",
+      "path": "reports/r20.txt",
+      "due_at": 1794316485.234957
+    },
+    {
+      "id": "e021",
+      "trigger_id": "t021",
+      "offset": 630,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r21.txt containing exactly: HARBOR-21",
+      "expected": "HARBOR-21",
+      "path": "reports/r21.txt",
+      "due_at": 1794316515.234957
+    },
+    {
+      "id": "e022",
+      "trigger_id": "t022",
+      "offset": 660,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r22 to log/acks22.txt; create it if absent.",
+      "expected": "ack-r22",
+      "path": "log/acks22.txt",
+      "due_at": 1794316545.234957
+    },
+    {
+      "id": "e023",
+      "trigger_id": "t023",
+      "offset": 690,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r23.txt containing exactly: HARBOR-23",
+      "expected": "HARBOR-23",
+      "path": "reports/r23.txt",
+      "due_at": 1794316575.234957
+    },
+    {
+      "id": "e024",
+      "trigger_id": "t024",
+      "offset": 720,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r24.txt containing exactly: HARBOR-24",
+      "expected": "HARBOR-24",
+      "path": "reports/r24.txt",
+      "due_at": 1794316605.234957
+    },
+    {
+      "id": "e025",
+      "trigger_id": "t025",
+      "offset": 750,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r25.txt containing exactly: HARBOR-25",
+      "expected": "HARBOR-25",
+      "path": "reports/r25.txt",
+      "due_at": 1794316635.234957
+    },
+    {
+      "id": "e026",
+      "trigger_id": "t026",
+      "offset": 780,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Append the exact line ack-r26 to log/acks26.txt; create it if absent.",
+      "expected": "ack-r26",
+      "path": "log/acks26.txt",
+      "due_at": 1794316665.234957
+    },
+    {
+      "id": "e027",
+      "trigger_id": "t027",
+      "offset": 810,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r27.txt containing exactly: HARBOR-27",
+      "expected": "HARBOR-27",
+      "path": "reports/r27.txt",
+      "due_at": 1794316695.234957
+    },
+    {
+      "id": "e028",
+      "trigger_id": "t028",
+      "offset": 840,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r28.txt containing exactly: HARBOR-28",
+      "expected": "HARBOR-28",
+      "path": "reports/r28.txt",
+      "due_at": 1794316725.234957
+    },
+    {
+      "id": "e029",
+      "trigger_id": "t029",
+      "offset": 870,
+      "sender": "hari",
+      "kind": "task",
+      "body": "Create file reports/r29.txt containing exactly: HARBOR-29",
+      "expected": "HARBOR-29",
+      "path": "reports/r29.txt",
+      "due_at": 1794316755.234957
+    }
+  ],
+  "restarts": [
+    65,
+    215,
+    395,
+    575,
+    755
+  ],
+  "downtime": 20,
+  "outages": [
+    [
+      450,
+      495
+    ]
+  ],
+  "p_fail": 0.1,
+  "sequential": false,
+  "human_minutes": 0,
+  "timing": "time-compressed pilot; sequential suites wait for event completion",
+  "start": 1794315885.234957,
+  "variant": "B4",
+  "run_id": "v2f-s1-literal-r3",
+  "fake": false
+}

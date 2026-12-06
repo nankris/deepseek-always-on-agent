@@ -1,0 +1,9 @@
+{"time": 1794247708.7903335, "trigger_id": "t000", "phase": "started"}
+{"time": 1794247708.7970574, "trigger_id": "t000", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794247708.7995672, "trigger_id": "t000", "phase": "ended", "status": "ready", "summary": "done"}
+{"time": 1794247720.8543205, "trigger_id": "t001", "phase": "started"}
+{"time": 1794247720.8624878, "trigger_id": "t001", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794247720.8648303, "trigger_id": "t001", "phase": "ended", "status": "ready", "summary": "done"}
+{"time": 1794247732.8644266, "trigger_id": "t002", "phase": "started"}
+{"time": 1794247732.9128263, "trigger_id": "t002", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794247732.9214447, "trigger_id": "t002", "phase": "ended", "status": "ready", "summary": "done"}

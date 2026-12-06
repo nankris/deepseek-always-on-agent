@@ -1,0 +1,1 @@
+B4 suite-2 restart stopped manually at 2026-11-10T02:48:44+05:30 after 74/132 events (too slow on shared CPU). Scored only on queries that were delivered.

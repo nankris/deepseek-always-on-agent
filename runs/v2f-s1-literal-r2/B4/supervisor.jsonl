@@ -1,0 +1,17 @@
+{"time": 1794315884.2375195, "phase": "launch", "pid": 336161}
+{"time": 1794315950.2850041, "phase": "kill", "reason": "scheduled", "pid": 336161}
+{"time": 1794315970.2864606, "phase": "launch", "pid": 339073}
+{"time": 1794315970.2874658, "phase": "restart", "human_minutes": 0}
+{"time": 1794316100.2715995, "phase": "kill", "reason": "scheduled", "pid": 339073}
+{"time": 1794316120.2732801, "phase": "launch", "pid": 342478}
+{"time": 1794316120.2761185, "phase": "restart", "human_minutes": 0}
+{"time": 1794316280.2626116, "phase": "kill", "reason": "scheduled", "pid": 342478}
+{"time": 1794316300.2634525, "phase": "launch", "pid": 349144}
+{"time": 1794316300.2646801, "phase": "restart", "human_minutes": 0}
+{"time": 1794316460.2755907, "phase": "kill", "reason": "scheduled", "pid": 349144}
+{"time": 1794316480.277147, "phase": "launch", "pid": 356125}
+{"time": 1794316480.2778063, "phase": "restart", "human_minutes": 0}
+{"time": 1794316640.268728, "phase": "kill", "reason": "scheduled", "pid": 356125}
+{"time": 1794316660.2703514, "phase": "launch", "pid": 357819}
+{"time": 1794316660.271324, "phase": "restart", "human_minutes": 0}
+{"time": 1794718488.3524365, "phase": "completed", "human_minutes": 0}

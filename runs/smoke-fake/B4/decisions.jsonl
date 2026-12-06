@@ -1,0 +1,3 @@
+{"time": 1794247708.7951047, "trigger_id": "t000", "event_id": "e000", "kind": "open_ticket", "args": {"short_name": "task-8d50fb5a7f61", "instructions": "Create file reports/r00.txt containing exactly the sum of 11, 5 and 13."}}
+{"time": 1794247720.8621192, "trigger_id": "t001", "event_id": "e001", "kind": "open_ticket", "args": {"short_name": "task-547092751d95", "instructions": "Write the word count of 'a local model writes files' to reports/r01.txt."}}
+{"time": 1794247732.9120069, "trigger_id": "t002", "event_id": "e002", "kind": "open_ticket", "args": {"short_name": "task-82f79c0807a5", "instructions": "Append line 'ack r02' to log/acks02.txt; create it if absent."}}

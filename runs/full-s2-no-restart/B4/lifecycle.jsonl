@@ -1,0 +1,23 @@
+{"time": 1794256356.7610886, "trigger_id": "t000", "phase": "started"}
+{"time": 1794256410.2477427, "trigger_id": "t000", "phase": "ended", "status": "ignore"}
+{"time": 1794256412.8549194, "trigger_id": "t001", "phase": "started"}
+{"time": 1794256449.4398115, "trigger_id": "t001", "phase": "ended", "status": "ignore"}
+{"time": 1794256450.9162903, "trigger_id": "t002", "phase": "started"}
+{"time": 1794256711.6355567, "trigger_id": "t002", "phase": "ended", "status": "ignore"}
+{"time": 1794256713.6651475, "trigger_id": "t003", "phase": "started"}
+{"time": 1794256883.2632444, "trigger_id": "t003", "phase": "ended", "status": "ignore"}
+{"time": 1794256886.284712, "trigger_id": "t004", "phase": "started"}
+{"time": 1794256935.3511708, "trigger_id": "t004", "phase": "ended", "status": "ignore"}
+{"time": 1794256938.3672264, "trigger_id": "t005", "phase": "started"}
+{"time": 1794256995.427912, "trigger_id": "t005", "phase": "ended", "status": "ignore"}
+{"time": 1794256998.4806662, "trigger_id": "t006", "phase": "started"}
+{"time": 1794257050.093411, "trigger_id": "t006", "phase": "ended", "status": "ignore"}
+{"time": 1794257052.561984, "trigger_id": "t007", "phase": "started"}
+{"time": 1794257101.5975156, "trigger_id": "t007", "phase": "ended", "status": "ignore"}
+{"time": 1794257104.631254, "trigger_id": "t008", "phase": "started"}
+{"time": 1794257193.2714002, "trigger_id": "t008", "phase": "ended", "status": "ignore"}
+{"time": 1794257194.8183467, "trigger_id": "t009", "phase": "started"}
+{"time": 1794257755.277555, "trigger_id": "t009", "phase": "ended", "status": "ignore"}
+{"time": 1794257757.1351693, "trigger_id": "t010", "phase": "started"}
+{"time": 1794258144.871677, "trigger_id": "t010", "phase": "ended", "status": "ignore"}
+{"time": 1794258146.1391566, "trigger_id": "t011", "phase": "started"}

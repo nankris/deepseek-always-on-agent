@@ -1,0 +1,7 @@
+{"time": 1794247705.2489147, "trigger_id": "t000", "phase": "started"}
+{"time": 1794247707.304533, "trigger_id": "t000", "phase": "started"}
+{"time": 1794247722.347622, "trigger_id": "t000", "phase": "ended", "status": "failed"}
+{"time": 1794247722.3987, "trigger_id": "t001", "phase": "started"}
+{"time": 1794247737.4284418, "trigger_id": "t001", "phase": "ended", "status": "failed"}
+{"time": 1794247737.4797394, "trigger_id": "t002", "phase": "started"}
+{"time": 1794247752.501767, "trigger_id": "t002", "phase": "ended", "status": "failed"}

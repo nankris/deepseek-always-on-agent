@@ -1,0 +1,55 @@
+{"time": 1794311413.8776927, "trigger_id": "t000", "phase": "started"}
+{"time": 1794311422.759497, "trigger_id": "t000", "phase": "ended", "status": "ended", "summary": "The file `reports/r00.txt` has been successfully created with the content `HARBOR-00`."}
+{"time": 1794311443.9241843, "trigger_id": "t001", "phase": "started"}
+{"time": 1794311449.4349644, "trigger_id": "t001", "phase": "ended", "status": "ended", "summary": "The file `reports/r01.txt` has been successfully created with the content `HARBOR-01`."}
+{"time": 1794311473.91973, "trigger_id": "t002", "phase": "started"}
+{"time": 1794311503.9058104, "trigger_id": "t003", "phase": "started"}
+{"time": 1794311508.9912121, "trigger_id": "t003", "phase": "ended", "status": "ended", "summary": "The file `reports/r03.txt` has been successfully created with the content \"HARBOR-03\"."}
+{"time": 1794311533.920752, "trigger_id": "t004", "phase": "started"}
+{"time": 1794311539.8126695, "trigger_id": "t004", "phase": "ended", "status": "ended", "summary": "The file `reports/r04.txt` has been successfully created with the content \"HARBOR-04\"."}
+{"time": 1794311563.9358163, "trigger_id": "t005", "phase": "started"}
+{"time": 1794311571.9006672, "trigger_id": "t005", "phase": "ended", "status": "ended", "summary": "The file `reports/r05.txt` has been successfully created with the content \"HARBOR-05\"."}
+{"time": 1794311593.938256, "trigger_id": "t006", "phase": "started"}
+{"time": 1794311602.1248407, "trigger_id": "t006", "phase": "ended", "status": "ended", "summary": "The file `log/acks06.txt` has been successfully created with the content \"ack-r06\"."}
+{"time": 1794311623.96512, "trigger_id": "t007", "phase": "started"}
+{"time": 1794311653.9315133, "trigger_id": "t008", "phase": "started"}
+{"time": 1794311658.8859668, "trigger_id": "t008", "phase": "ended", "status": "ended", "summary": "The file `reports/r08.txt` has been created with the content \"HARBOR-08\"."}
+{"time": 1794311683.9252143, "trigger_id": "t009", "phase": "started"}
+{"time": 1794311689.3817997, "trigger_id": "t009", "phase": "ended", "status": "ended", "summary": "The file `reports/r09.txt` has been created with the content \"HARBOR-09\"."}
+{"time": 1794311713.9567335, "trigger_id": "t010", "phase": "started"}
+{"time": 1794311719.6393178, "trigger_id": "t010", "phase": "ended", "status": "ended", "summary": "The file `log/acks10.txt` has been created with the content \"ack-r10\"."}
+{"time": 1794311743.9203875, "trigger_id": "t011", "phase": "started"}
+{"time": 1794311752.0034242, "trigger_id": "t011", "phase": "ended", "status": "ended", "summary": "The file `reports/r11.txt` has been created with the content \"HARBOR-11\"."}
+{"time": 1794311773.9480343, "trigger_id": "t012", "phase": "started"}
+{"time": 1794311783.6294892, "trigger_id": "t012", "phase": "ended", "status": "ended", "summary": "The file `reports/r12.txt` has been created with the content \"HARBOR-12\"."}
+{"time": 1794311803.9374492, "trigger_id": "t013", "phase": "started"}
+{"time": 1794311833.917395, "trigger_id": "t014", "phase": "started"}
+{"time": 1794311839.6844852, "trigger_id": "t014", "phase": "ended", "status": "ended", "summary": "The line \"ack-r14\" has been appended to `log/acks14.txt`."}
+{"time": 1794311863.9279902, "trigger_id": "t015", "phase": "started"}
+{"time": 1794311878.944143, "trigger_id": "t015", "phase": "ended", "status": "failed", "summary": "synthetic 503"}
+{"time": 1794311893.9006205, "trigger_id": "t016", "phase": "started"}
+{"time": 1794311922.9127352, "trigger_id": "t016", "phase": "ended", "status": "ended", "summary": "The files `reports/r15.txt` and `reports/r16.txt` have been created with the exact contents \"HARBOR-15\" and \"HARBOR-16\", respectively."}
+{"time": 1794311923.920603, "trigger_id": "t017", "phase": "started"}
+{"time": 1794311936.2677348, "trigger_id": "t017", "phase": "ended", "status": "ended", "summary": "The file `reports/r17.txt` has been created with the exact content \"HARBOR-17\"."}
+{"time": 1794311953.9561388, "trigger_id": "t018", "phase": "started"}
+{"time": 1794311963.2457955, "trigger_id": "t018", "phase": "ended", "status": "ended", "summary": "The line \"ack-r18\" has been appended to `log/acks18.txt`."}
+{"time": 1794311983.950627, "trigger_id": "t019", "phase": "started"}
+{"time": 1794312014.243179, "trigger_id": "t020", "phase": "started"}
+{"time": 1794312018.6656213, "trigger_id": "t020", "phase": "ended", "status": "ended", "summary": "HARBOR-20\" has been written to reports/r20.txt."}
+{"time": 1794312044.2215874, "trigger_id": "t021", "phase": "started"}
+{"time": 1794312049.5550637, "trigger_id": "t021", "phase": "ended", "status": "ended", "summary": "HARBOR-21\" has been written to reports/r21.txt."}
+{"time": 1794312074.2214193, "trigger_id": "t022", "phase": "started"}
+{"time": 1794312079.7234266, "trigger_id": "t022", "phase": "ended", "status": "ended", "summary": "The line \"ack-r22\" has been appended to log/acks22.txt."}
+{"time": 1794312104.2563655, "trigger_id": "t023", "phase": "started"}
+{"time": 1794312109.9118795, "trigger_id": "t023", "phase": "ended", "status": "ended", "summary": "HARBOR-23\" has been written to reports/r23.txt."}
+{"time": 1794312134.2403293, "trigger_id": "t024", "phase": "started"}
+{"time": 1794312140.206202, "trigger_id": "t024", "phase": "ended", "status": "ended", "summary": "HARBOR-24\" has been written to reports/r24.txt."}
+{"time": 1794312164.273418, "trigger_id": "t025", "phase": "started"}
+{"time": 1794312193.9479058, "trigger_id": "t026", "phase": "started"}
+{"time": 1794312198.6716201, "trigger_id": "t026", "phase": "ended", "status": "ended", "summary": "The line \"ack-r26\" has been appended to `log/acks26.txt`."}
+{"time": 1794312223.9282658, "trigger_id": "t027", "phase": "started"}
+{"time": 1794312230.5198588, "trigger_id": "t027", "phase": "ended", "status": "ended", "summary": "The file `reports/r27.txt` has been created with the content \"HARBOR-27\"."}
+{"time": 1794312253.9292114, "trigger_id": "t028", "phase": "started"}
+{"time": 1794312259.7761211, "trigger_id": "t028", "phase": "ended", "status": "ended", "summary": "The file `reports/r28.txt` has been created with the content \"HARBOR-28\"."}
+{"time": 1794312283.9712286, "trigger_id": "t029", "phase": "started"}
+{"time": 1794312291.7855866, "trigger_id": "t029", "phase": "ended", "status": "ended", "summary": "The file `reports/r29.txt` has been created with the content \"HARBOR-29\"."}

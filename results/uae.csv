@@ -1,0 +1,7 @@
+run_id,suite,task_set,condition,variant,status,n,successes,failed,UAE_tokens,UAE_time,UAE_h,human_assumption
+full-s1,1,mixed,no-restart,B1,complete,30,5,25,18.89787587875123,0.309173817886857,2.1295504944816246,"5 human-min per failed task (assumed, not measured)"
+full-s1,1,mixed,no-restart,B3,complete,30,4,26,12.242149721491094,0.1724128225548812,1.6042308916047925,"5 human-min per failed task (assumed, not measured)"
+full-s1,1,mixed,no-restart,B4,complete,30,11,19,8.489422950769065,0.24124932180736536,3.820687052154694,"5 human-min per failed task (assumed, not measured)"
+full-s1-literal,1,literal,no-restart,B1,complete,30,16,14,54.64667509136241,1.2090605795104556,10.962983941512482,"5 human-min per failed task (assumed, not measured)"
+full-s1-literal,1,literal,no-restart,B3,complete,30,10,20,29.022521476665894,0.43766370330012494,4.97209000145848,"5 human-min per failed task (assumed, not measured)"
+full-s1-literal,1,literal,no-restart,B4,complete,30,27,3,21.284311097797467,0.6218197974866491,17.780236279584337,"5 human-min per failed task (assumed, not measured)"

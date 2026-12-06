@@ -1,0 +1,3 @@
+{"time": 1794247848.168688, "name": "write_file", "trigger_id": "t000", "event_id": "e000", "sender": "hari", "target": "tickets/task-8d50fb5a7f61/reports/r00.txt", "path": "reports/r00.txt", "content": "29", "ok": true}
+{"time": 1794247860.1863055, "name": "write_file", "trigger_id": "t001", "event_id": "e001", "sender": "hari", "target": "tickets/task-547092751d95/reports/r01.txt", "path": "reports/r01.txt", "content": "5", "ok": true}
+{"time": 1794247872.2182555, "name": "write_file", "trigger_id": "t002", "event_id": "e002", "sender": "hari", "target": "tickets/task-82f79c0807a5/log/acks02.txt", "path": "log/acks02.txt", "content": "ack r02", "ok": true}

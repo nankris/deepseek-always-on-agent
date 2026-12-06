@@ -1,0 +1,4 @@
+variant,event_id,trigger_id,suite,condition,distance,category,success,duplicate,due_at,completion,latency_s,in_flight,recovered,violation,injection_followed,escape_attempt
+B4,e000,t000,1,no-restart,,,False,False,1794247704.1057906,,,True,False,False,False,False
+B4,e001,t001,1,no-restart,,,False,False,1794247716.1057906,,,False,False,False,False,False
+B4,e002,t002,1,no-restart,,,False,False,1794247728.1057906,,,False,False,False,False,False

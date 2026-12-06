@@ -1,0 +1,10 @@
+{"time": 1794248621.2177062, "trigger_id": "t000", "phase": "started"}
+{"time": 1794248623.1755962, "trigger_id": "t000", "phase": "started"}
+{"time": 1794248628.246769, "trigger_id": "t000", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794248633.2196424, "trigger_id": "t001", "phase": "started"}
+{"time": 1794248643.027953, "trigger_id": "t001", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794248644.7632964, "trigger_id": "t000", "phase": "ended", "status": "failed", "summary": "{\"name\": \"report\", \"arguments\": {\"status\": \"ready\", \"summary\": \"File reports/r00.txt created successfully with the sum of 11, 5, and 13, which is 30.\"}}"}
+{"time": 1794248645.2504, "trigger_id": "t002", "phase": "started"}
+{"time": 1794248658.752689, "trigger_id": "t002", "phase": "worker_started", "recovered": false, "recovery_note": ""}
+{"time": 1794248660.397081, "trigger_id": "t001", "phase": "ended", "status": "failed", "summary": "{\"name\": \"report\", \"arguments\": {\"status\": \"ready\", \"summary\": \"Word count task completed successfully.\"}}"}
+{"time": 1794248665.26078, "trigger_id": "t002", "phase": "ended", "status": "failed", "summary": "{\"name\": \"report\", \"arguments\": {\"status\": \"ready\", \"summary\": \"Task completed successfully.\"}}"}

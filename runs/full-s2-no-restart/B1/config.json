@@ -1,0 +1,7 @@
+{
+  "fake": false,
+  "seed": 7,
+  "p_fail": 0.0,
+  "outages": [],
+  "batch_noise": 10
+}
